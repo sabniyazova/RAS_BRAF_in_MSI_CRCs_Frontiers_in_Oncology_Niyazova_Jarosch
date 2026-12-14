@@ -1,2 +1,6 @@
 # RAS_BRAF_in_MSI_CRCs_Frontiers_in_Oncology_Niyazova_Jarosch
-R scripts for statistical analyses and figure generation investigating stage-dependent mutation frequencies and prognostic associations of BRAF, KRAS, and NRAS in dMMR/MSI-H colorectal cancer, including mutation subgroup analyses, Kaplan–Meier survival analyses, Cox regression models, and TCGA cohort analyses.
+This repository contains the R scripts used for the statistical analyses and figure generation of our study investigating stage-dependent mutation frequencies and prognostic associations of BRAF and KRAS mutations in dMMR/MSI-H colorectal cancer.
+The scripts include analyses of mutation frequencies, Kaplan–Meier survival analyses, univariate and multivarite Cox regression models, combined mutation subgroup analyses, and analyses of the TCGA cohort.
+All statistical analyses were performed using R. The required R packages are specified in the respective scripts.
+
+Individual-level patient data from the institutional cohort are not publicly available due to data protection and patient confidentiality requirements.
